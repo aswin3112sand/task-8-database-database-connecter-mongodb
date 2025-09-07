@@ -1,0 +1,10 @@
+[{
+  "_id": {
+    "$oid": "68bcece6e12ddae64498ab8b"
+  },
+  "id": "10",
+  "product_name": "Generic Wooden Pizza",
+  "product_price": 84,
+  "product_material": "Frozen",
+  "product_color": "indigo"
+}]
